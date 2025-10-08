@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redirecting...</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    height: 100vh;
+    background: linear-gradient(135deg, #111, #1a1a1a);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+  }
+
+  /* Money Rain Animation */
+  .money {
+    position: absolute;
+    top: -50px;
+    width: 30px;
+    height: 30px;
+    background-image: url('https://i.ibb.co/0jW7Q6N/money.png');
+    background-size: cover;
+    animation: fall linear infinite;
+    opacity: 0.9;
+  }
+
+  @keyframes fall {
+    0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+  }
+
+  .container {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 85%;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 0 20px rgba(0,255,100,0.3);
+  }
+
+  h1 {
+    font-size: 26px;
+    margin-bottom: 18px;
+  }
+
+  button {
+    background: linear-gradient(90deg, #00ff6a, #00bfff);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    transform: scale(1.05);
+  }
+
+  p {
+    margin-top: 22px;
+    font-size: 15px;
+    color: #ccc;
+  }
+
+  a {
+    color: #00ffb3;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>🎁 Download / Open Link</h1>
+  <button id="openBtn">Open Job Page</button>
+
+  <p>Join our Telegram channels for more exclusive offers and loots 👇</p>
+  <p>
+    👉 <a href="https://t.me/+bQUSBWIVT-dmZjA9" target="_blank">Channel 1</a><br>
+    👉 <a href="https://t.me/+MIUc2C7mWaxmZmY1" target="_blank">Channel 2</a>
+  </p>
+</div>
+
+<script>
+  // 💸 Create random money rain elements
+  for (let i = 0; i < 25; i++) {
+    let money = document.createElement("div");
+    money.classList.add("money");
+    document.body.appendChild(money);
+    money.style.left = Math.random() * 100 + "vw";
+    money.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    money.style.animationDelay = Math.random() * 5 + "s";
+  }
+
+  // 🔁 Redirect logic
+  document.getElementById("openBtn").addEventListener("click", function() {
+    window.open("https://www.myjobnews.com/?1757158472840oBeZlQMlMwvn5%2FBlVkU5iJGHlkKWBp7Gu7uRhQ%2F4zd75UB3SX0%2FWPrqYf9S1v5ipDSOytBzqnRdcW%2FN%2BGja09sb4d5TcdKvVI%2F%2FYrhx%2FED%2Fnzk0JH%2B6E1ejmZb0jMLzWeUYKGG9VXBjz0qXcpgBhJM650ZZvsi1G25yW%2FKsevYRyIgZ8DWQzmYo6d5JQvxp1#/", "_blank");
+    setTimeout(() => {
+      window.location.href = "https://t.me/+bQUSBWIVT-dmZjA9";
+    }, 5000);
+  });
+</script>
+
+</body>
+</html>
